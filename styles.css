@@ -202,3 +202,8 @@ html.js .client-card span{display:none}
 .ci-phone{color:#3d4352;font-size:.92rem;font-weight:600}
 @keyframes infoSwap{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.marquee-track,.client-card{transition:none}}
+
+.download-row{display:flex;gap:12px;flex-wrap:wrap;margin-top:18px}
+.btn-outline{border:1px solid rgba(27,44,60,.28);color:var(--light-ink)}
+.btn-outline:hover{border-color:var(--light-ink);transform:translateY(-2px)}
+.download-note{color:var(--muted);font-size:.88rem;margin-top:14px;max-width:560px}
