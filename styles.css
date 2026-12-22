@@ -207,5 +207,10 @@ html.js .client-card span{display:none}
 .btn-outline{border:1px solid rgba(27,44,60,.28);color:var(--light-ink)}
 .btn-outline:hover{border-color:var(--light-ink);transform:translateY(-2px)}
 .download-note{color:var(--muted);font-size:.88rem;margin-top:14px;max-width:560px}
-.macsuite .machub-mock.app-shot{height:auto}
+.macsuite .machub-mock.app-shot{height:auto;background:#EEF1F0;border-color:#E2E6E4}
+.macsuite .machub-mock.app-shot .mock-top{gap:8px;padding:12px 14px;border-bottom:0}
+.macsuite .machub-mock.app-shot .mock-top span{width:12px;height:12px;box-shadow:inset 0 0 0 .5px rgba(0,0,0,.15)}
+.macsuite .machub-mock.app-shot .mock-top span:nth-child(1){background:#FF5F57}
+.macsuite .machub-mock.app-shot .mock-top span:nth-child(2){background:#FEBC2E}
+.macsuite .machub-mock.app-shot .mock-top span:nth-child(3){background:#28C840}
 .app-shot-img{display:block;width:100%;height:auto}
